@@ -39,8 +39,8 @@ usually where an ambitious idea needs both engineering depth and a practical pat
 - Previously, Software Engineer Intern at **Universal Selfcare** 
 - M.S. Computer Engineering student at **Rutgers University**
 - Winner at **HackPrinceton Spring 2026**
-- Recent work: **[SignalRank](https://surya0901.github.io/SignalRank/)**, **[Surya Player](https://github.com/surya0901/surya-player)**, and Raspberry Pi hardware projects
-- Fun fact: **I started in biomedical engineering and now build technology across disciplines.**
+- Recent work: **[Distributed LLM Scaling Benchmarks](https://github.com/surya0901/dist-llm-scaling-benchmarks)**, **[PyForge Gym](https://github.com/surya0901/pyforge-gym)** and **[Sky Rewind](https://github.com/surya0901/sky-rewind)**.
+- Fun fact: **I took three trips to Europe in one year, visiting France, Switzerland, and Iceland.**
 
 <br>
 
@@ -182,6 +182,9 @@ usually where an ambitious idea needs both engineering depth and a practical pat
 
 | project | demo / code | stack |
 |---|---|---|
+| **[Distributed LLM Scaling Benchmarks](https://github.com/surya0901/dist-llm-scaling-benchmarks)** | Team project benchmarking DDP, FSDP, and HSDP on up to 16 NVIDIA A100 GPUs | `PyTorch` `DDP` `FSDP` `HSDP` |
+| **[PyForge Gym](https://github.com/surya0901/pyforge-gym)** | Python interview drills, Claude-graded system design, and live mock interviews | `TypeScript` `React` `Claude` |
+| **[Sky Rewind](https://github.com/surya0901/sky-rewind)** | Interactive night-sky explorer for historical dates and locations | `TypeScript` `Python` |
 | **[SignalRank](https://github.com/surya0901/SignalRank)** | [Live demo](https://surya0901.github.io/SignalRank/) | `React` `TypeScript` `FastAPI` `PostgreSQL` `scikit-learn` |
 | **[Surya Player](https://github.com/surya0901/surya-player)** | [Code & setup](https://github.com/surya0901/surya-player) | `Electron` `React` `JavaScript` `OAuth` |
 | **[Raspberry Pi Photobooth](https://github.com/surya0901/RaspberryPi-Photobooth)** | [Hardware & setup](https://github.com/surya0901/RaspberryPi-Photobooth) | `Python` `Raspberry Pi` `Picamera2` `GPIO` |
