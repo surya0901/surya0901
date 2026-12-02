@@ -40,7 +40,7 @@ usually where an ambitious idea needs both engineering depth and a practical pat
 - M.S. Computer Engineering student at **Rutgers University**
 - Winner at **HackPrinceton Spring 2026**
 - Recent work: **[Distributed LLM Scaling Benchmarks](https://github.com/surya0901/dist-llm-scaling-benchmarks)**, **[PyForge Gym](https://github.com/surya0901/pyforge-gym)** and **[Sky Rewind](https://github.com/surya0901/sky-rewind)**.
-- Fun fact: **I took three trips to Europe in one year, visiting France, Switzerland, and Iceland.**
+- Fun fact: **I flew to Europe three times in one year, visiting France, Switzerland, and Iceland.**
 
 <br>
 
@@ -178,20 +178,18 @@ usually where an ambitious idea needs both engineering depth and a practical pat
 </tr>
 </table>
 
-<sub>
+</div>
 
-| project | demo / code | stack |
-|---|---|---|
-| **[Distributed LLM Scaling Benchmarks](https://github.com/surya0901/dist-llm-scaling-benchmarks)** | Team project benchmarking DDP, FSDP, and HSDP on up to 16 NVIDIA A100 GPUs | `PyTorch` `DDP` `FSDP` `HSDP` |
-| **[PyForge Gym](https://github.com/surya0901/pyforge-gym)** | Python interview drills, Claude-graded system design, and live mock interviews | `TypeScript` `React` `Claude` |
-| **[Sky Rewind](https://github.com/surya0901/sky-rewind)** | Interactive night-sky explorer for historical dates and locations | `TypeScript` `Python` |
-| **[SignalRank](https://github.com/surya0901/SignalRank)** | [Live demo](https://surya0901.github.io/SignalRank/) | `React` `TypeScript` `FastAPI` `PostgreSQL` `scikit-learn` |
-| **[Surya Player](https://github.com/surya0901/surya-player)** | [Code & setup](https://github.com/surya0901/surya-player) | `Electron` `React` `JavaScript` `OAuth` |
-| **[Raspberry Pi Photobooth](https://github.com/surya0901/RaspberryPi-Photobooth)** | [Hardware & setup](https://github.com/surya0901/RaspberryPi-Photobooth) | `Python` `Raspberry Pi` `Picamera2` `GPIO` |
-| **[Fall Detection](https://github.com/surya0901/ai-fall-detection)** | [Team project](https://github.com/surya0901/ai-fall-detection) | `Python` `OpenCV` `MediaPipe` `Twilio` |
-| **[Hanuman's Leap](https://github.com/surya0901/ramayana-hanumans-leap)** | [Play demo](https://surya0901.github.io/ramayana-hanumans-leap/) | `TypeScript` `Phaser` `Vite` |
+- **[Distributed LLM Scaling Benchmarks](https://github.com/surya0901/dist-llm-scaling-benchmarks)** · Team project benchmarking DDP, FSDP, and HSDP on up to 16 NVIDIA A100 GPUs · `PyTorch` `DDP` `FSDP` `HSDP`
+- **[PyForge Gym](https://github.com/surya0901/pyforge-gym)** · Python interview drills, Claude-graded system design, and live mock interviews · `TypeScript` `React` `Claude`
+- **[Sky Rewind](https://github.com/surya0901/sky-rewind)** · Interactive night-sky explorer for historical dates and locations · `TypeScript` `Python`
+- **[SignalRank](https://github.com/surya0901/SignalRank)** · [Live demo](https://surya0901.github.io/SignalRank/) · `React` `TypeScript` `FastAPI` `PostgreSQL` `scikit-learn`
+- **[Surya Player](https://github.com/surya0901/surya-player)** · [Code & setup](https://github.com/surya0901/surya-player) · `Electron` `React` `JavaScript` `OAuth`
+- **[Raspberry Pi Photobooth](https://github.com/surya0901/RaspberryPi-Photobooth)** · [Hardware & setup](https://github.com/surya0901/RaspberryPi-Photobooth) · `Python` `Raspberry Pi` `Picamera2` `GPIO`
+- **[Fall Detection](https://github.com/surya0901/ai-fall-detection)** · [Team project](https://github.com/surya0901/ai-fall-detection) · `Python` `OpenCV` `MediaPipe` `Twilio`
+- **[Hanuman's Leap](https://github.com/surya0901/ramayana-hanumans-leap)** · [Play demo](https://surya0901.github.io/ramayana-hanumans-leap/) · `TypeScript` `Phaser` `Vite`
 
-</sub>
+<div align="center">
 
 </div>
 
