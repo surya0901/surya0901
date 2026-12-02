@@ -180,18 +180,19 @@ usually where an ambitious idea needs both engineering depth and a practical pat
 
 </div>
 
-- **[Distributed LLM Scaling Benchmarks](https://github.com/surya0901/dist-llm-scaling-benchmarks)** · Team project benchmarking DDP, FSDP, and HSDP on up to 16 NVIDIA A100 GPUs · `PyTorch` `DDP` `FSDP` `HSDP`
-- **[PyForge Gym](https://github.com/surya0901/pyforge-gym)** · Python interview drills, Claude-graded system design, and live mock interviews · `TypeScript` `React` `Claude`
-- **[Sky Rewind](https://github.com/surya0901/sky-rewind)** · Interactive night-sky explorer for historical dates and locations · `TypeScript` `Python`
-- **[SignalRank](https://github.com/surya0901/SignalRank)** · [Live demo](https://surya0901.github.io/SignalRank/) · `React` `TypeScript` `FastAPI` `PostgreSQL` `scikit-learn`
-- **[Surya Player](https://github.com/surya0901/surya-player)** · [Code & setup](https://github.com/surya0901/surya-player) · `Electron` `React` `JavaScript` `OAuth`
-- **[Raspberry Pi Photobooth](https://github.com/surya0901/RaspberryPi-Photobooth)** · [Hardware & setup](https://github.com/surya0901/RaspberryPi-Photobooth) · `Python` `Raspberry Pi` `Picamera2` `GPIO`
-- **[Fall Detection](https://github.com/surya0901/ai-fall-detection)** · [Team project](https://github.com/surya0901/ai-fall-detection) · `Python` `OpenCV` `MediaPipe` `Twilio`
-- **[Hanuman's Leap](https://github.com/surya0901/ramayana-hanumans-leap)** · [Play demo](https://surya0901.github.io/ramayana-hanumans-leap/) · `TypeScript` `Phaser` `Vite`
+### Project directory
 
-<div align="center">
+| Project | What it does |
+| --- | --- |
+| [LLM Scaling Benchmarks](https://github.com/surya0901/dist-llm-scaling-benchmarks) | Team benchmark of PyTorch training strategies on up to 16 A100 GPUs |
+| [PyForge Gym](https://github.com/surya0901/pyforge-gym) · [Demo](https://pyforge-gym.app.space) | Python drills and Claude-graded system design practice |
+| [Sky Rewind](https://github.com/surya0901/sky-rewind) | Explore the night sky at historical dates and locations |
+| [SignalRank](https://github.com/surya0901/SignalRank) · [Demo](https://surya0901.github.io/SignalRank/) | Explainable movie recommendations |
+| [Surya Player](https://github.com/surya0901/surya-player) | Pixel-art desktop music player |
+| [Raspberry Pi Photobooth](https://github.com/surya0901/RaspberryPi-Photobooth) | Touchscreen photo capture and thermal printing |
+| [Fall Detection](https://github.com/surya0901/ai-fall-detection) | Team-built computer vision prototype with voice alerts |
+| [Hanuman's Leap](https://github.com/surya0901/ramayana-hanumans-leap) · [Play](https://surya0901.github.io/ramayana-hanumans-leap/) | Browser platformer built with Phaser |
 
-</div>
 
 ---
 
